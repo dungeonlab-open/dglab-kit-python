@@ -1,6 +1,6 @@
 [project]
 name = "dglab-kit-python"
-version = "0.1.0"
+version = "0.1.1"
 description = "Python SDK for the DG-LAB App V3 and V4 WebSocket protocols."
 readme = "README.md"
 license-files = ["LICENSE"]
@@ -9,7 +9,7 @@ authors = [
 ]
 requires-python = ">=3.13"
 dependencies = [
-    "websockets>=15.0.1",
+    "websockets>=17.4",
 ]
 
 [project.urls]
