@@ -8,6 +8,9 @@ English | [简体中文](https://github.com/dungeonlab-open/dglab-kit-python/blo
 
 </div>
 
+> [!IMPORTANT]
+> For information on commercial use, safety guidance, and responsibilities related to this project, see the [DG-LAB Open Protocols and Open-Source Projects: Commercial Use and Safety Notice](https://github.com/dungeonlab-open/.github/blob/main/DG-LAB_LICENSE.md).
+
 DGLAB KIT is a Python SDK for the **DG-LAB App**. It uses `asyncio` to pair with the app over WebSocket and control the local devices exposed by the app.
 
 The SDK provides two main components:

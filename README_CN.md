@@ -8,6 +8,9 @@
 
 </div>
 
+> [!IMPORTANT]
+> 关于本项目的商业使用、安全指引及责任边界，请参阅 [DG-LAB 开放协议与开源项目商用及安全说明](https://github.com/dungeonlab-open/.github/blob/main/DG-LAB_LICENSE_CN.md)
+
 DGLAB KIT 面向 **DG-LAB App** 的 Python SDK。它使用 `asyncio` 通过 WebSocket 与 App 配对，并控制 App 暴露的本地设备
 
 SDK 提供两类能力：
